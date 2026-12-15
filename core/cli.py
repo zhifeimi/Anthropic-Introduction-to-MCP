@@ -200,6 +200,8 @@ class CliApp:
         while True:
             try:
                 user_input = await self.session.prompt_async("> ")
+                if user_input.strip() == "/exit":
+                    break
                 if not user_input.strip():
                     continue
 
